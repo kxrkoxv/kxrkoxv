@@ -1,8 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="kxrko · Izzy Corp">
+<style>
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 6s linear infinite;opacity:0}
+@keyframes ring{0%{transform:scale(.35);opacity:.55}100%{transform:scale(2.9);opacity:0}}
+.core{transform-box:fill-box;transform-origin:center;animation:core 4s ease-in-out infinite}
+@keyframes core{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.12)}}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.7}50%{opacity:1}}
+.dot{transform-box:fill-box;transform-origin:center;animation:dot 3.2s ease-in-out infinite}
+@keyframes dot{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) scale(1.15)}}
+.word{animation:in 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.t{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:20px;letter-spacing:4px;fill:#9A9AA3;opacity:0;animation:t 9s infinite}
+@keyframes t{0%{opacity:0;transform:translateY(8px)}6%,28%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t:first-of-type{opacity:1}}
+</style>
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
-<radialGradient id="r" cx="1000" cy="180" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C5CFF" stop-opacity=".35"/><stop offset=".55" stop-color="#22D3EE" stop-opacity=".08"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient></defs>
-<rect width="1280" height="360" fill="#0B0B0C"/><rect width="1280" height="360" fill="url(#r)"/><path d="M1000 140L1040 180L1000 220L960 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.22" stroke-width="1.5"/><path d="M1000 100L1080 180L1000 260L920 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.18857142857142858" stroke-width="1.5"/><path d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.15714285714285714" stroke-width="1.5"/><path d="M1000 20L1160 180L1000 340L840 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.1257142857142857" stroke-width="1.5"/><path d="M1000 -20L1200 180L1000 380L800 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.09428571428571429" stroke-width="1.5"/><path d="M1000 -60L1240 180L1000 420L760 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.06285714285714285" stroke-width="1.5"/><path d="M1000 -100L1280 180L1000 460L720 180Z" fill="none" stroke="#F2F2EF" stroke-opacity="0.03142857142857144" stroke-width="1.5"/>
-<path d="M1000 140L1040 180L1000 220L960 180Z" fill="url(#g)"/>
-<g transform="translate(84 104) scale(2.5)"><path d="M0 0L10 0L10 40L0 40Z M19 0L91 0L91 10L19 10Z M19 30L91 30L91 40L19 40Z M41.55 0L55 0L32.45 40L19 40Z M77.55 0L91 0L68.45 40L55 40Z M131.54 0L142.46 0L114.46 64L103.54 64Z M98.54 0L109.46 0L125.21 36L114.29 36Z" fill="#F2F2EF"/><path d="M5 -20.2L12.2 -13L5 -5.8L-2.2 -13Z" fill="url(#g)"/></g>
-<text x="84" y="326" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" letter-spacing="4" fill="#9A9AA3">KXRKO · FULL-STACK · SA-MP (PAWN/LUA)</text>
+<radialGradient id="r" cx="1000" cy="180" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C5CFF" stop-opacity=".4"/><stop offset=".55" stop-color="#22D3EE" stop-opacity=".1"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="360" fill="#0B0B0C"/><rect class="glow" width="1280" height="360" fill="url(#r)"/>
+<path class="ring" style="animation-delay:0.0s" d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-width="1.6"/><path class="ring" style="animation-delay:-1.2s" d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-width="1.6"/><path class="ring" style="animation-delay:-2.4s" d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-width="1.6"/><path class="ring" style="animation-delay:-3.5999999999999996s" d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-width="1.6"/><path class="ring" style="animation-delay:-4.8s" d="M1000 60L1120 180L1000 300L880 180Z" fill="none" stroke="#F2F2EF" stroke-width="1.6"/>
+<path class="core" d="M1000 140L1040 180L1000 220L960 180Z" fill="url(#g)"/>
+<g class="word"><g transform="translate(84 104) scale(2.5)"><path d="M0 0L10 0L10 40L0 40Z M19 0L91 0L91 10L19 10Z M19 30L91 30L91 40L19 40Z M41.55 0L55 0L32.45 40L19 40Z M77.55 0L91 0L68.45 40L55 40Z M131.54 0L142.46 0L114.46 64L103.54 64Z M98.54 0L109.46 0L125.21 36L114.29 36Z" fill="#F2F2EF"/><path class="dot" d="M5 -20.2L12.2 -13L5 -5.8L-2.2 -13Z" fill="url(#g)"/></g></g>
+<text class="t" style="animation-delay:0s" x="84" y="326">FULL-STACK · WEB Y APPS</text><text class="t" style="animation-delay:3s" x="84" y="326">SA-MP · PAWN / LUA</text><text class="t" style="animation-delay:6s" x="84" y="326">IZZY CORP · HECHO CON CRITERIO</text><rect class="cur" x="0" y="0" width="0" height="0"/>
 </svg>
