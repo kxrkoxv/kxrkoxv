@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Desarrollador full-stack · Scripts para SA-MP · Webs, apps y sistemas con Izzy Corp">
+<style>.tx{font:500 28px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#F2F2EF}.cu{opacity:0}
+@keyframes w0{0%,0.00%{width:0}8.50%,20.00%{width:418px}24.99%,100%{width:0}}
+@keyframes c0{0%,0.00%{opacity:0}0.01%,24.99%{opacity:1}25.00%,100%{opacity:0}}
+@keyframes mv0{0%,0.00%{transform:translateX(0)}8.50%,20.00%{transform:translateX(418px)}24.99%,100%{transform:translateX(0)}}
+@keyframes w1{0%,25.00%{width:0}33.50%,45.00%{width:539px}49.99%,100%{width:0}}
+@keyframes c1{0%,25.00%{opacity:0}25.01%,49.99%{opacity:1}50.00%,100%{opacity:0}}
+@keyframes mv1{0%,25.00%{transform:translateX(0)}33.50%,45.00%{transform:translateX(539px)}49.99%,100%{transform:translateX(0)}}
+@keyframes w2{0%,50.00%{width:0}58.50%,70.00%{width:609px}74.99%,100%{width:0}}
+@keyframes c2{0%,50.00%{opacity:0}50.01%,74.99%{opacity:1}75.00%,100%{opacity:0}}
+@keyframes mv2{0%,50.00%{transform:translateX(0)}58.50%,70.00%{transform:translateX(609px)}74.99%,100%{transform:translateX(0)}}
+@keyframes w3{0%,75.00%{width:0}83.50%,95.00%{width:331px}99.99%,100%{width:0}}
+@keyframes c3{0%,75.00%{opacity:0}75.01%,99.99%{opacity:1}100.00%,100%{opacity:0}}
+@keyframes mv3{0%,75.00%{transform:translateX(0)}83.50%,95.00%{transform:translateX(331px)}99.99%,100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<g transform="translate(4 6)"><g><clipPath id="k0"><rect x="0" y="0" height="44" style="animation:w0 16.8s steps(26,end) infinite"/></clipPath>
+<text x="0" y="32" clip-path="url(#k0)" class="tx">Desarrollador full-stack</text>
+<rect class="cu" x="0" y="8" width="3" height="30" fill="url(#g)" style="animation:c0 16.8s linear infinite,mv0 16.8s steps(26,end) infinite"/></g><g><clipPath id="k1"><rect x="0" y="0" height="44" style="animation:w1 16.8s steps(26,end) infinite"/></clipPath>
+<text x="0" y="32" clip-path="url(#k1)" class="tx">Scripts para SA-MP · Pawn y Lua</text>
+<rect class="cu" x="0" y="8" width="3" height="30" fill="url(#g)" style="animation:c1 16.8s linear infinite,mv1 16.8s steps(26,end) infinite"/></g><g><clipPath id="k2"><rect x="0" y="0" height="44" style="animation:w2 16.8s steps(26,end) infinite"/></clipPath>
+<text x="0" y="32" clip-path="url(#k2)" class="tx">Webs, apps y sistemas con Izzy Corp</text>
+<rect class="cu" x="0" y="8" width="3" height="30" fill="url(#g)" style="animation:c2 16.8s linear infinite,mv2 16.8s steps(26,end) infinite"/></g><g><clipPath id="k3"><rect x="0" y="0" height="44" style="animation:w3 16.8s steps(26,end) infinite"/></clipPath>
+<text x="0" y="32" clip-path="url(#k3)" class="tx">Hecho con criterio.</text>
+<rect class="cu" x="0" y="8" width="3" height="30" fill="url(#g)" style="animation:c3 16.8s linear infinite,mv3 16.8s steps(26,end) infinite"/></g></g></svg>

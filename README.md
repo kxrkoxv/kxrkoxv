@@ -3,25 +3,34 @@
   <img alt="kxrko · Izzy Corp" src="assets/banner-light.svg" width="100%">
 </picture>
 
-### Hola, soy kxrko 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
+    <img alt="Desarrollador full-stack · Scripts para SA-MP · Webs, apps y sistemas con Izzy Corp" src="assets/typing-light.svg">
+  </picture>
+</p>
 
-Desarrollador **full-stack** y de **scripts para SA-MP** (Pawn y Lua). Construyo webs, apps y sistemas a medida para negocios con [**Izzy Corp**](https://izzycorp-web.vercel.app).
+<img src="assets/divider.svg" width="100%" alt="">
 
-<br>
+Hola, soy **kxrko**. Construyo webs, apps y sistemas a medida para negocios con [**Izzy Corp**](https://izzycorp-web.vercel.app), y escribo scripts para **SA-MP / GTA SA** en Pawn y Lua.
 
-| | |
-|---|---|
-| **Web y apps** | TypeScript · React · Node · Postgres · SwiftUI |
-| **SA-MP / GTA SA** | Pawn · Lua (MoonLoader) · ImGui · SQLite |
-| **Agencia** | [Izzy Corp](https://github.com/izzycorp) · webs, apps y sistemas para negocios |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="TypeScript, React, Node, Postgres, SwiftUI, Pawn, Lua, ImGui, SQLite, Vite, Vercel, Tailwind" src="assets/stack-light.svg" width="100%">
+</picture>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
 ### Proyectos
 
 - **[XFY-Music](https://github.com/kxrkoxv/XFY-Music)** · reproductor de música con letras en tiempo real, cuentas seguras y continuidad entre dispositivos.
 - **[Chat-Imgui](https://github.com/kxrkoxv/Chat-Imgui)** · script de MoonLoader que reemplaza el chat nativo de SA-MP por una interfaz ImGui moderna, con persistencia en SQLite y sistema de actualización.
 
-<br>
+### Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kxrkoxv/kxrkoxv/output/snake-dark.svg">
+  <img alt="Serpiente comiéndose las contribuciones" src="https://raw.githubusercontent.com/kxrkoxv/kxrkoxv/output/snake.svg" width="100%">
+</picture>
 
 <sub>Hecho con criterio. · [izzycorp-web.vercel.app](https://izzycorp-web.vercel.app)</sub>
